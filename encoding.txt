@@ -1,0 +1,81 @@
+Id: Drop
+MSSubClass: One-Hot Encoding
+MSZoning: One-Hot Encoding
+LotFrontage: Numerical
+LotArea: Numerical
+Street: One-Hot Encoding
+Alley: One-Hot Encoding
+LotShape: Ordinal Encoding
+LandContour: One-Hot Encoding
+Utilities: One-Hot Encoding
+LotConfig: One-Hot Encoding
+LandSlope: Ordinal Encoding
+Neighborhood: One-Hot Encoding
+Condition1: One-Hot Encoding
+Condition2: One-Hot Encoding
+BldgType: One-Hot Encoding
+HouseStyle: One-Hot Encoding
+OverallQual: Numerical
+OverallCond: Numerical
+YearBuilt: Numerical
+YearRemodAdd: Numerical
+RoofStyle: One-Hot Encoding
+RoofMatl: One-Hot Encoding
+Exterior1st: One-Hot Encoding
+Exterior2nd: One-Hot Encoding
+MasVnrType: One-Hot Encoding
+MasVnrArea: Numerical
+ExterQual: Ordinal Encoding
+ExterCond: Ordinal Encoding
+Foundation: One-Hot Encoding
+BsmtQual: Ordinal Encoding
+BsmtCond: Ordinal Encoding
+BsmtExposure: Ordinal Encoding
+BsmtFinType1: Ordinal Encoding
+BsmtFinSF1: Numerical
+BsmtFinType2: Ordinal Encoding
+BsmtFinSF2: Numerical
+BsmtUnfSF: Numerical
+TotalBsmtSF: Numerical
+Heating: One-Hot Encoding
+HeatingQC: Ordinal Encoding
+CentralAir: One-Hot Encoding
+Electrical: One-Hot Encoding
+1stFlrSF: Numerical
+2ndFlrSF: Numerical
+LowQualFinSF: Numerical
+GrLivArea: Numerical
+BsmtFullBath: Numerical
+BsmtHalfBath: Numerical
+FullBath: Numerical
+HalfBath: Numerical
+BedroomAbvGr: Numerical
+KitchenAbvGr: Numerical
+KitchenQual: Ordinal Encoding
+TotRmsAbvGrd: Numerical
+Functional: Ordinal Encoding
+Fireplaces: Numerical
+FireplaceQu: Ordinal Encoding
+GarageType: One-Hot Encoding
+GarageYrBlt: Numerical
+GarageFinish: Ordinal Encoding
+GarageCars: Numerical
+GarageArea: Numerical
+GarageQual: Ordinal Encoding
+GarageCond: Ordinal Encoding
+PavedDrive: Ordinal Encoding
+WoodDeckSF: Numerical
+OpenPorchSF: Numerical
+EnclosedPorch: Numerical
+3SsnPorch: Numerical
+ScreenPorch: Numerical
+PoolArea: Numerical
+PoolQC: Ordinal Encoding
+Fence: Ordinal Encoding
+MiscFeature: One-Hot Encoding
+MiscVal: Numerical
+MoSold: Numerical
+YrSold: Numerical
+SaleType: One-Hot Encoding
+SaleCondition: One-Hot Encoding
+SalePrice: Target
